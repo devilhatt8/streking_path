@@ -1,0 +1,66 @@
+:root {
+  /* Color */
+  --bg-base: rgb(32, 32, 32);
+  --bg-elevated: rgb(40, 40, 40);
+  --surface-light: #e8e6e3;
+  --surface-white: #ffffff;
+
+  --accent: #e8672c;
+  --accent-hover: #d5591f;
+  --accent-soft: rgba(232, 103, 44, 0.12);
+
+  --text-primary: #1a1a1a;
+  --text-secondary: #6a6a70;
+  --text-muted: #8a8a8f;
+  --text-on-dark: #e8e6e3;
+  --text-on-dark-muted: #9a9aa0;
+
+  --border: #e2e2e6;
+  --border-dark: rgba(255, 255, 255, 0.1);
+  --btn-dark: #333333;
+  --btn-dark-hover: #1a1a1a;
+
+  /* Priority */
+  --priority-high: #d94f3d;
+  --priority-medium: #e8a02c;
+  --priority-low: #5a8f7b;
+
+  /* Typography */
+  --font-display: "Montserrat", sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+
+  /* Shape */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-card: 0 20px 60px rgba(0, 0, 0, 0.5);
+  --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.18);
+
+  /* Signature grid background */
+  --grid-line: rgba(255, 255, 255, 0.06);
+  --grid-size: 40px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --speed-fast: 0.15s;
+  --speed-med: 0.3s;
+}
+
+/* Reusable signature surface: dark base + grid overlay */
+.grid-surface {
+  background-color: var(--bg-base);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+}
+
+/* Display type — reserve for level-ups, celebrations, section headers */
+.display-type {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}

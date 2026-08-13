@@ -1,8 +1,10 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import RotatingWords from "./RotatingWords";
 
 export default function LoginForm() {
   const [showPassword, setShowPassword] = useState(false);
+  const navigate = useNavigate();
 
   return (
     <div className="login-form">
@@ -13,6 +15,8 @@ export default function LoginForm() {
       <form
         onSubmit={(e) => {
           e.preventDefault();
+          // Auth is not wired yet — Supabase slots in here in the next step.
+          navigate("/app");
         }}
       >
         <div className="input-group">
